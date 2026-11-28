@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#1E2A5A">
 <title>Log in | Vairus University</title>
-<link href="styles.css" rel="stylesheet">
+<link href="styles.css?v=2" rel="stylesheet">
 <link href="login-layout.css" rel="stylesheet">
 <script src="form.js" defer></script>
 <script src="login.js" defer></script>
@@ -16,7 +16,7 @@
 <section class="university-intro" aria-label="Vairus University">
 <img class="campus-image" src="assets/img/university_bg.jpg" alt="University building overlooking a landscaped courtyard">
 <div class="intro-shade"></div>
-<div class="university-brand"><span class="brand-mark" aria-hidden="true">V<span></span></span><span>Vairus<br>University</span></div>
+<div class="university-brand"><img class="brand-logo" src="assets/img/logo.png" alt="" aria-hidden="true"><span>Vairus<br>University</span></div>
 <div class="intro-copy"><span class="gold-rule" aria-hidden="true"></span><h1>Your next chapter <br>starts here.</h1><p>A place to learn, grow, and move forward.<br>Welcome to your university community.</p></div>
 <ol class="login-steps"><li><strong>Log in</strong><span>Use your university account.</span></li><li><strong>Choose subjects</strong><span>Plan your next semester.</span></li><li><strong>Submit for review</strong><span>Track your enrollment online.</span></li></ol>
 <p class="intro-footer">Vairus University &middot; Online enrollment</p>

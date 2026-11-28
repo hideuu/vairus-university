@@ -42,15 +42,15 @@ ob_start();
     <meta name="theme-color" content="#1E2A5A">
     <title><?= escape_html($title) ?> | Vairus University</title>
     <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="../portal.css">
+    <link rel="stylesheet" href="../portal.css?v=2">
     <script src="../form.js" defer></script>
-    <script src="../portal.js" defer></script>
+    <script src="../portal.js?v=2" defer></script>
 </head>
 <body class="portal-body portal-<?= escape_html($portal_role) ?> page-<?= escape_html($page) ?>">
 <a class="skip-link" href="#main-content">Skip to content</a>
 <header class="topbar">
     <div class="header-inner">
-        <a class="sidebar-brand" href="index.php"><span class="brand-mark" aria-hidden="true">V<span></span></span><span>Vairus University<small><?= $portal_role === 'admin' ? 'Admin console' : 'Student portal' ?></small></span></a>
+        <a class="sidebar-brand" href="index.php"><img class="brand-logo" src="../assets/img/logo.png" alt="" aria-hidden="true"><span>Vairus University<small><?= $portal_role === 'admin' ? 'Admin console' : 'Student portal' ?></small></span></a>
         <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="portal-navigation" hidden><?= icon('menu') ?><span>Menu</span></button>
         <div class="sidebar" id="portal-navigation">
             <nav aria-label="Main navigation">

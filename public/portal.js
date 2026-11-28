@@ -99,3 +99,13 @@ function updateSelection() {
 subjects.forEach((input) => input.addEventListener('change', updateSelection));
 updateSelection();
 document.querySelectorAll('.print-button').forEach((button) => button.addEventListener('click', () => window.print()));
+
+// Label each cell with its column heading so tables can stack as cards on phones.
+document.querySelectorAll('.portal-body table').forEach((table) => {
+    const labels = [...table.querySelectorAll('thead th')].map((th) => th.textContent.trim());
+    if (!labels.length) return;
+    table.classList.add('stack-table');
+    table.querySelectorAll('tbody tr').forEach((row) => {
+        [...row.children].forEach((cell, i) => { if (labels[i] && !cell.hasAttribute('colspan')) cell.dataset.label = labels[i]; });
+    });
+});

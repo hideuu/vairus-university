@@ -195,7 +195,7 @@ function render_dashboard()
 {
     global $user, $portal_role, $student;
     $admin=$portal_role==='admin';
-    $greeting=$admin?'Welcome to administration.':'Hi '.explode(' ',$user['full_name'])[0].', ready to enroll?';
+    $greeting=$admin?'Welcome Admin!':'Hi '.explode(' ',$user['full_name'])[0].', ready to enroll?';
     echo '<section class="welcome-banner"><div><h1>'.escape_html($greeting).'</h1><p>'.($admin?'Manage student records, organize subject offerings, and keep enrollment moving.':'Choose your subjects, track your enrollment, and keep your university profile up to date.').'</p>'.link_button($admin?'?page=enrollments&status=pending':'?page=enroll',$admin?'Review enrollments':'Enroll in subjects',false).'</div><img src="../assets/img/university_bg1.jpg" alt="University campus" class="welcome-photo"></section>';
     $shortcuts = $admin ? [
         ['students','Manage students','Student records and contact details'], ['subjects','Manage subjects','Your university subject catalog'], ['sections','Manage sections','Classes, year levels, and capacity'], ['reports','Generate reports','Download CSV or print your records'],
